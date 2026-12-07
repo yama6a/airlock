@@ -9,9 +9,9 @@ ARG CLAUDE_VERSION=2.1.337
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.37.3
 # renovate: datasource=github-releases depName=helm/helm
-ARG HELM_VERSION=v4.3.2
+ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=derailed/k9s
-ARG K9S_VERSION=v0.51.0
+ARG K9S_VERSION=v0.60.0
 # renovate: datasource=github-releases depName=kubernetes-sigs/kustomize
 ARG KUSTOMIZE_VERSION=v5.8.3
 # renovate: datasource=github-releases depName=ahmetb/kubectx
