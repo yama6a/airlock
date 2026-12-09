@@ -7,7 +7,7 @@ ARG UV_VERSION=0.13.13@sha256:b22461f453ec935bce4a4c3f81f6a0b108868936a28d19ba26
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
 ARG CLAUDE_VERSION=2.1.337
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=v1.37.3
+ARG KUBECTL_VERSION=v1.37.4
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=derailed/k9s
@@ -27,7 +27,7 @@ ARG GH_VERSION=2.106.1
 # renovate: datasource=github-releases depName=nektos/act
 ARG ACT_VERSION=v0.2.99
 # renovate: datasource=github-tags depName=golang/go versioning=regex:^go(?<major>\d+)\.(?<minor>\d+)(\.(?<patch>\d+))?$
-ARG GO_VERSION=go1.27.4
+ARG GO_VERSION=go1.27.5
 # renovate: datasource=github-tags depName=nodejs/node
 ARG NODE_VERSION=v26.14.0
 # renovate: datasource=go depName=golang.org/x/tools/gopls
