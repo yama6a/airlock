@@ -29,7 +29,7 @@ ARG ACT_VERSION=v0.2.99
 # renovate: datasource=github-tags depName=golang/go versioning=regex:^go(?<major>\d+)\.(?<minor>\d+)(\.(?<patch>\d+))?$
 ARG GO_VERSION=go1.27.5
 # renovate: datasource=github-tags depName=nodejs/node
-ARG NODE_VERSION=v26.14.0
+ARG NODE_VERSION=v26.15.0
 # renovate: datasource=go depName=golang.org/x/tools/gopls
 ARG GOPLS_VERSION=v0.24.0
 # renovate: datasource=go depName=github.com/oapi-codegen/oapi-codegen/v2
@@ -39,7 +39,7 @@ ARG GOFUMPT_VERSION=v0.12.0
 # renovate: datasource=go depName=golang.org/x/vuln
 ARG GOVULNCHECK_VERSION=v1.10.0
 # renovate: datasource=github-releases depName=golangci/golangci-lint
-ARG GOLANGCI_LINT_VERSION=2.15.0
+ARG GOLANGCI_LINT_VERSION=2.16.0
 # renovate: datasource=npm depName=playwright
 ARG PLAYWRIGHT_VERSION=1.65.2
 # renovate: datasource=pypi depName=pgcli
