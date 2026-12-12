@@ -5,7 +5,7 @@ ARG UV_VERSION=0.13.14@sha256:c27ad011934a5ce853963fef628d402706dac38f6621bf9ccd
 
 # Global scope. Redeclare each ARG bare above the RUN that uses it, so a bump rebuilds from there down.
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_VERSION=2.1.341
+ARG CLAUDE_VERSION=2.1.346
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.37.4
 # renovate: datasource=github-releases depName=helm/helm
@@ -31,7 +31,7 @@ ARG GO_VERSION=go1.27.5
 # renovate: datasource=github-tags depName=nodejs/node
 ARG NODE_VERSION=v26.15.0
 # renovate: datasource=go depName=golang.org/x/tools/gopls
-ARG GOPLS_VERSION=v0.24.0
+ARG GOPLS_VERSION=v0.25.0
 # renovate: datasource=go depName=github.com/oapi-codegen/oapi-codegen/v2
 ARG OAPI_CODEGEN_VERSION=v2.9.0
 # renovate: datasource=go depName=mvdan.cc/gofumpt
