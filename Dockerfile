@@ -1,13 +1,13 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # Its own stage because BuildKit refuses a variable in COPY --from, only in FROM.
-ARG UV_VERSION=0.13.16@sha256:492bbd8e3e2c99944a4c1d7b27710e89394d969552b744997797029223094c09
+ARG UV_VERSION=0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9
 
 # Global scope. Redeclare each ARG bare above the RUN that uses it, so a bump rebuilds from there down.
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_VERSION=2.1.348
+ARG CLAUDE_VERSION=2.1.351
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
-ARG KUBECTL_VERSION=v1.37.4
+ARG KUBECTL_VERSION=v1.38.0
 # renovate: datasource=github-releases depName=helm/helm
 ARG HELM_VERSION=v4.3.3
 # renovate: datasource=github-releases depName=derailed/k9s
@@ -23,7 +23,7 @@ ARG KUBESEAL_VERSION=0.41.2
 # renovate: datasource=github-releases depName=mikefarah/yq
 ARG YQ_VERSION=v4.55.1
 # renovate: datasource=github-releases depName=cli/cli
-ARG GH_VERSION=2.107.0
+ARG GH_VERSION=2.108.0
 # renovate: datasource=github-releases depName=nektos/act
 ARG ACT_VERSION=v0.2.99
 # renovate: datasource=github-tags depName=golang/go versioning=regex:^go(?<major>\d+)\.(?<minor>\d+)(\.(?<patch>\d+))?$
