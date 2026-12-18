@@ -1,11 +1,11 @@
 # syntax=docker/dockerfile:1@sha256:572cebbc2b15e6f84c077742952674889cb63cd5e9b80abdffcbe587b6f19183
 
 # Its own stage because BuildKit refuses a variable in COPY --from, only in FROM.
-ARG UV_VERSION=0.13.17@sha256:8378047194bd6f361220fb1a9af9cebb3f348ae967f2c7d5997d47fc3dd64fe9
+ARG UV_VERSION=0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc734ad2358f2c7f
 
 # Global scope. Redeclare each ARG bare above the RUN that uses it, so a bump rebuilds from there down.
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_VERSION=2.1.351
+ARG CLAUDE_VERSION=2.1.352
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.38.0
 # renovate: datasource=github-releases depName=helm/helm
@@ -29,7 +29,7 @@ ARG ACT_VERSION=v0.2.99
 # renovate: datasource=github-tags depName=golang/go versioning=regex:^go(?<major>\d+)\.(?<minor>\d+)(\.(?<patch>\d+))?$
 ARG GO_VERSION=go1.27.5
 # renovate: datasource=github-tags depName=nodejs/node
-ARG NODE_VERSION=v26.15.0
+ARG NODE_VERSION=v26.15.1
 # renovate: datasource=go depName=golang.org/x/tools/gopls
 ARG GOPLS_VERSION=v0.25.0
 # renovate: datasource=go depName=github.com/oapi-codegen/oapi-codegen/v2
@@ -41,7 +41,7 @@ ARG GOVULNCHECK_VERSION=v1.11.0
 # renovate: datasource=github-releases depName=golangci/golangci-lint
 ARG GOLANGCI_LINT_VERSION=2.16.0
 # renovate: datasource=npm depName=playwright
-ARG PLAYWRIGHT_VERSION=1.66.0
+ARG PLAYWRIGHT_VERSION=1.66.1
 # renovate: datasource=pypi depName=pgcli
 ARG PGCLI_VERSION=4.7.1
 # renovate: datasource=docker depName=postgres
