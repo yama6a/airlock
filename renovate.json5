@@ -14,7 +14,7 @@
   // that safe, since a bumped version whose download URL no longer exists fails there rather than on
   // someone's laptop.
   $schema: "https://docs.renovatebot.com/renovate-schema.json",
-  extends: ["github>yama6a/gha:default.json5"],
+  extends: ["github>pontiki-ab/gha:default.json5"],
 
   prConcurrentLimit: 5,
 
