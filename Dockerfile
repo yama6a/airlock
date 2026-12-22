@@ -5,7 +5,7 @@ ARG UV_VERSION=0.14.0@sha256:63f073253f2826c7776cfd6072c08003422c4ada0ed87c7edc7
 
 # Global scope. Redeclare each ARG bare above the RUN that uses it, so a bump rebuilds from there down.
 # renovate: datasource=npm depName=@anthropic-ai/claude-code
-ARG CLAUDE_VERSION=2.1.353
+ARG CLAUDE_VERSION=2.1.354
 # renovate: datasource=github-releases depName=kubernetes/kubernetes
 ARG KUBECTL_VERSION=v1.38.0
 # renovate: datasource=github-releases depName=helm/helm
