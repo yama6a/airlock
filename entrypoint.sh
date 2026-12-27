@@ -139,7 +139,7 @@ if [[ "${AIRLOCK_FIX_SIGNING:-1}" != 0 ]]; then
       for k in "$HOME_DIR"/.ssh/*; do
         [[ -f "$k" ]] || continue
         case "$k" in *.pub) continue ;; esac
-        head -1 "$k" 2> /dev/null | grep -q 'PRIVATE KEY' || continue
+        grep -q 'PRIVATE KEY' < <(head -1 "$k" 2> /dev/null) || continue
         got="$(pubkey_fingerprint "$k")" # empty when encrypted, so it is skipped
         if [[ -n "$got" && "$got" == "$want" ]]; then
           found="$k"
