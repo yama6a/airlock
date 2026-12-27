@@ -84,7 +84,7 @@ head_ "config folder"
 for bad_dir in "$HOME" / relative/path "$(dirname "$HOME")"; do
   out="$(env -i PATH="$BIN" HOME="$HOME" AIRLOCK_CONFIG_DIR="$bad_dir" /bin/bash "$ROOT/airlock" --help 2>&1)"
   case "$out" in *"AIRLOCK_CONFIG_DIR=$bad_dir"*) ok "refuses AIRLOCK_CONFIG_DIR=$bad_dir" ;;
-  *) bad "AIRLOCK_CONFIG_DIR=$bad_dir: $(printf '%s' "$out" | head -1)" ;; esac
+    *) bad "AIRLOCK_CONFIG_DIR=$bad_dir: $(printf '%s' "$out" | head -1)" ;; esac
 done
 mkdir -p "$FIX/home/cfg/skills"
 out="$(env -i PATH="$BIN" HOME="$FIX/home" AIRLOCK_ENGINE=noengine AIRLOCK_CONFIG_DIR="$FIX/home/cfg" \
@@ -112,7 +112,7 @@ expect_die "is not a variable name" --env "a-b=x"
 expect_die "needs NAME=value" --env
 out="$(airlock --env AIRLOCK_SMOKE_UNSET)"
 case "$out" in *"unset on the host, skipped"*) ok "bare --env of an unset var skips" ;;
-*) bad "bare --env: $(printf '%s' "$out" | head -1)" ;; esac
+  *) bad "bare --env: $(printf '%s' "$out" | head -1)" ;; esac
 
 head_ "--add-dir"
 mkdir -p "$FIX/repo" "$FIX/conf"
@@ -125,7 +125,7 @@ expect_die "outside the paths" --add-dir /etc
 expect_die "needs a directory" --add-dir-ro
 out="$(airlock --add-dir-rw "$FIX/repo" --add-dir-ro "$FIX/repo")"
 case "$out" in *"cannot reach noengine"*) ok "valid dirs get past parsing" ;;
-*) bad "valid dirs: $(printf '%s' "$out" | head -1)" ;; esac
+  *) bad "valid dirs: $(printf '%s' "$out" | head -1)" ;; esac
 
 head_ "seed detection and copy"
 if ! tar --no-mac-metadata -cf /dev/null -C "$FIX" . 2> /dev/null; then
@@ -173,9 +173,9 @@ seed_out="$(
 )"
 
 case "$seed_out" in *"dangling symlink skills/a/broken"*) ok "nested dangling link excluded" ;;
-*) bad "nested dangling link not excluded" ;; esac
+  *) bad "nested dangling link not excluded" ;; esac
 case "$seed_out" in *"dangling symlink hooks"*) bad "top-level dangling link was offered" ;;
-*) ok "top-level dangling link not offered" ;; esac
+  *) ok "top-level dangling link not offered" ;; esac
 
 if [[ -d "$FIX/x" ]]; then
   for want in settings.json CLAUDE.md skills/a/SKILL.md host-scripts/status.sh .mcp-seed.json; do

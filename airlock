@@ -309,7 +309,7 @@ done
 
 ENGINE="${AIRLOCK_ENGINE:-docker}"
 command -v "$ENGINE" > /dev/null || die "$ENGINE not found on PATH"
-if "$ENGINE" --version 2> /dev/null | grep -qi podman; then
+if grep -qi podman < <("$ENGINE" --version 2> /dev/null); then
   die "$ENGINE is podman, which differs on userns mapping and socket discovery; unsupported"
 fi
 
