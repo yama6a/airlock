@@ -43,7 +43,7 @@ ARG GOLANGCI_LINT_VERSION=2.16.0
 # renovate: datasource=npm depName=playwright
 ARG PLAYWRIGHT_VERSION=1.66.1
 # renovate: datasource=pypi depName=pgcli
-ARG PGCLI_VERSION=4.7.1
+ARG PGCLI_VERSION=4.8.1
 # renovate: datasource=docker depName=postgres
 ARG PG_MAJOR=19
 
